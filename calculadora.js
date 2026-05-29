@@ -20,6 +20,10 @@ function multiplicar(n1, n2) {
 //função dividir, dividindo os valores de n1 e n2
 function dividir(n1, n2) {
   console.log("Vamos dividir");
+  if (n2 == 0){
+    console.log("Não se divide por 0 burro");
+    return;
+  }
   let resultado = n1 / n2;
   console.log("O resultado é ", resultado);
 }
